@@ -1,0 +1,399 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Rajdhani:wght@500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #080d1a;
+  color: #ffffff;
+}
+
+header {
+  width: 100%;
+  padding: 20px 8%;
+  background: #080d1a;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h2 {
+  font-family: "Rajdhani", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+nav h2 span {
+  color: #e63946;
+}
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links a {
+  color: #b8c1d1;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #e63946;
+}
+
+.home {
+  min-height: calc(100vh - 130px);
+  padding: 65px 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  background:
+    repeating-conic-gradient(
+      from 0deg at 80% 50%,
+      transparent 0deg 8deg,
+      rgba(230, 57, 70, 0.07) 8deg 9deg,
+      transparent 9deg 18deg
+    ),
+    repeating-radial-gradient(
+      circle at 80% 50%,
+      transparent 0 45px,
+      rgba(40, 100, 180, 0.12) 46px 47px,
+      transparent 48px 90px
+    ),
+    #080d1a;
+}
+
+.home-text {
+  max-width: 600px;
+}
+
+.small-title {
+  color: #e63946;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.home-text h1 {
+  font-family: "Rajdhani", sans-serif;
+  font-size: 52px;
+  line-height: 1.15;
+  margin-bottom: 12px;
+}
+
+.home-text h1 span {
+  color: #e63946;
+}
+
+.home-text h2 {
+  font-size: 20px;
+  font-weight: 500;
+  color: #aab4c5;
+  margin-bottom: 22px;
+}
+
+.home-text > p:not(.small-title) {
+  color: #c1c9d6;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 24px;
+}
+
+.home-image {
+  width: 320px;
+  height: 320px;
+  flex-shrink: 0;
+  border: 5px solid #e63946;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 0 30px rgba(230, 57, 70, 0.25);
+}
+
+.home-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.motto {
+  max-width: 520px;
+  margin-top: 26px;
+  margin-bottom: 30px;
+  padding-left: 16px;
+  border-left: 3px solid #e63946;
+}
+
+.motto p {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #e63946;
+  margin-bottom: 9px;
+}
+
+.motto h3 {
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.8;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.motto span {
+  font-size: 11px;
+  color: #aab4c5;
+}
+
+.btn {
+  display: inline-block;
+  padding: 11px 28px;
+  background: #e63946;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #b92735;
+  transform: translateY(-3px);
+}
+
+.page {
+  min-height: calc(100vh - 130px);
+  padding: 55px 10%;
+}
+
+.about-page {
+  background:
+    radial-gradient(
+      circle at 10% 20%,
+      rgba(40, 100, 180, 0.15),
+      transparent 35%
+    ),
+    repeating-linear-gradient(
+      135deg,
+      transparent 0 100px,
+      rgba(230, 57, 70, 0.04) 100px 102px
+    ),
+    #080d1a;
+}
+
+.page-title {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin: 0 auto 60px;
+}
+
+.about-page .page-title {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin: 0 auto 60px;
+}
+
+.page-title .small-title {
+  margin-bottom: 18px;
+}
+
+.page-title h1 {
+  font-family: "Rajdhani", sans-serif;
+  font-size: 42px;
+  margin-bottom: 8px;
+}
+
+.page-title p:not(.small-title) {
+  color: #aab4c5;
+  font-size: 14px;
+}
+
+.info-section {
+  display: flex;
+  gap: 25px;
+  margin-bottom: 25px;
+}
+
+.info-box {
+  flex: 1;
+  padding: 25px;
+  background: rgba(17, 27, 48, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+}
+
+.info-box h2 {
+  font-family: "Rajdhani", sans-serif;
+  font-size: 24px;
+  color: #e63946;
+  margin-bottom: 18px;
+}
+
+.info-box p {
+  color: #c1c9d6;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.info-box strong {
+  color: #ffffff;
+}
+
+.info-box ul {
+  padding-left: 20px;
+  color: #c1c9d6;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.info-box a,
+.contact-box a {
+  color: #6da9ff;
+  text-decoration: none;
+}
+
+.info-box a:hover,
+.contact-box a:hover {
+  text-decoration: underline;
+}
+
+.contact-page {
+  min-height: calc(100vh - 130px);
+  padding: 65px 10%;
+  text-align: center;
+  background:
+    repeating-conic-gradient(
+      from 0deg at 80% 50%,
+      transparent 0deg 8deg,
+      rgba(230, 57, 70, 0.07) 8deg 9deg,
+      transparent 9deg 18deg
+    ),
+    repeating-radial-gradient(
+      circle at 80% 50%,
+      transparent 0 45px,
+      rgba(40, 100, 180, 0.12) 46px 47px,
+      transparent 48px 90px
+    ),
+    #080d1a;
+}
+
+.contact-page .page-title {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin: 0 auto 60px;
+}
+
+.contact-box {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 35px;
+  background: rgba(17, 27, 48, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  text-align: center;
+}
+
+.contact-box h2 {
+  font-family: "Rajdhani", sans-serif;
+  font-size: 25px;
+  color: #e63946;
+  margin-bottom: 20px;
+}
+
+.contact-box p {
+  color: #c1c9d6;
+  font-size: 14px;
+  line-height: 2.2;
+}
+
+footer {
+  padding: 18px;
+  text-align: center;
+  background: #060a14;
+  color: #7f8ba0;
+  font-size: 11px;
+}
+
+@media (max-width: 700px) {
+  header {
+    padding: 18px 6%;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links {
+    gap: 22px;
+  }
+
+  .home {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 45px 7%;
+    gap: 35px;
+  }
+
+  .home-text h1 {
+    font-size: 40px;
+  }
+
+  .home-text h2 {
+    font-size: 17px;
+  }
+
+  .home-image {
+    width: 230px;
+    height: 230px;
+  }
+
+  .motto {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+  }
+
+  .about-page .page-title {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+
+  .info-section {
+    flex-direction: column;
+  }
+
+  .page-title h1 {
+    font-size: 36px;
+  }
+
+  .contact-box {
+    padding: 25px;
+  }
+}
